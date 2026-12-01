@@ -6,7 +6,6 @@ abstract	,	abstrait / abstraite
 absurd	,	absurde
 abundant	,	abondant / abondante
 abysmal	,	épouvantable
-adequate	,	adéquat / adéquate
 academic	,	académique
 acceptable	,	acceptable
 accomplished	,	accompli / accomplie
@@ -15,6 +14,7 @@ acerbic	,	acerbe
 active	,	actif / active
 addicted	,	accro
 adept	,	excellent / excellente
+adequate	,	adéquat / adéquate
 adorable	,	adorable
 advanced	,	avancé / avancée
 advantageous	,	avantageux / avantageuse
@@ -175,8 +175,8 @@ daily	,	quotidien / quotidienne
 dairy	,	laitier / laitière
 damaged	,	endommagé / endommagée
 dangerous	,	dangereux / dangereuse
-dark(color)	,	foncé / foncée
 dark	,	sombre
+dark(color)	,	foncé / foncée
 dazzling	,	éblouissant / éblouissante
 dead	,	mort / morte
 deaf	,	sourd / sourde
@@ -233,8 +233,8 @@ eager	,	désireux / désireuse
 early	,	tôt
 eastern	,	oriental / orientale
 easy	,	facile
-educational	,	pédagogique / éducatif / éducative
 ecological	,	écologique
+educational	,	pédagogique / éducatif / éducative
 effective	,	efficace
 efficient	,	efficace
 elementary	,	élémentaire
@@ -250,9 +250,9 @@ enlightened	,	éclairé / éclairée
 enormous	,	énorme
 enriching	,	enrichissant / enrichissante
 entire	,	entier / entière
+envious	,	envieux / envieuse
 equal	,	égal / égale
 equivalent	,	équivalent / équivalente
-envious	,	envieux / envieuse
 equivocal	,	équivoque
 ergonomic	,	ergonomique
 erratic	,	erratique
@@ -294,16 +294,18 @@ far	,	loin
 fashionable	,	branché / branchée
 fast	,	vite
 fat	,	gros / grosse
-fatty	,	gras / grasse
 fatal	,	fatal / fatale
+fatty	,	gras / grasse
 favorite	,	préféré / préférée
 feasible	,	réalisable
 febrile	,	fébrile
 federal	,	fédéral / fédérale
 female	,	femelle
+feudal	,	féodal / féodale
 fierce	,	féroce
 filthy	,	crasseux / crasseuse
 finished	,	fini / finie
+firm	,	ferme
 fiscal	,	fiscal / fiscale
 fixed	,	fixé / fixée
 flashing	,	clignotant / clignotante
@@ -321,11 +323,9 @@ fraudulent	,	frauduleux / frauduleuse
 free	,	libre
 frequent	,	fréquent / fréquente
 fresh	,	frais / fraîche
-firm	,	ferme
+frosted(glass)	,	dépoli / dépolie
 frozen	,	congelé / congelée
 frugal	,	frugal / frugale
-feudal	,	féodal / féodale
-frosted(glass)	,	dépoli / dépolie
 full	,	plein / pleine
 functional	,	fonctionnel / fonctionnelle
 fundamental	,	fondamental / fondamentale
@@ -400,7 +400,6 @@ ideal	,	idéal / idéale
 identical	,	identique
 idiomatic	,	idiomatique
 illegal	,	illégal / illégale
-lower	,	inférieur / inférieure
 immense	,	immense
 immersive	,	immersif / immersive
 imminent	,	imminent / imminente
@@ -410,8 +409,8 @@ impassable	,	infranchissable
 impeccable	,	impeccable
 imperative	,	impératif / impérative
 imperial	,	impérial / impériale
-impossible	,	impossible
 important	,	important / importante
+impossible	,	impossible
 impregnable	,	imprenable
 impressed	,	impressionné / impressionnée
 impressive	,	impressionnant / impressionnante
@@ -433,8 +432,8 @@ inevitable	,	inévitable
 infallible	,	infaillible
 infamous	,	infâme
 infectious	,	infectieux / infectieuse
-infinite	,	infini / infinie
 inferior	,	inférieur / inférieure
+infinite	,	infini / infinie
 initial	,	initial / initiale
 innate	,	inné / innée
 inner	,	intérieur / intérieure
@@ -443,16 +442,16 @@ innovative	,	innovant / innovante
 inside	,	intérieur / intérieure
 insipid	,	insipide
 insistent	,	insistant / insistante
+insulting	,	insultant / insultante
 intact	,	intact / intacte
 intelligible	,	intelligible
-intentional	,	intentionnel / intentionnelle
-interstellar	,	interstellaire
-intolerable	,	intolérable
-insulting	,	insultant / insultante
 intense	,	intense
+intentional	,	intentionnel / intentionnelle
 interesting	,	intéressant / intéressante
 intermittent	,	intermittent / intermittente
 internal	,	interne
+interstellar	,	interstellaire
+intolerable	,	intolérable
 intriguing	,	intrigant / intrigante
 intuitive	,	intuitif / intuitive
 inveterate	,	invétéré / invétérée
@@ -478,6 +477,7 @@ logical	,	logique
 long	,	long / longue
 loose	,	lâche
 low	,	faible / bas / basse
+lower	,	inférieur / inférieure
 lucky	,	chanceux / chanceuse
 macabre	,	macabre
 magnificent	,	magnifique
@@ -541,10 +541,10 @@ obnoxious	,	odieux / odieuse
 obscene	,	obscène
 obsessed	,	obsédé / obsédée
 obsolete	,	obsolète
-occasional	,	occasionnel / occasionnelle
 obvious	,	évident / évidente
-offensive	,	offensif / offensive
+occasional	,	occasionnel / occasionnelle
 off-putting	,	rébarbatif / rébarbative
+offensive	,	offensif / offensive
 oily	,	huileux / huileuse
 old	,	vieux / vieil / vieille
 old-fashioned	,	démodé
@@ -588,8 +588,8 @@ playful	,	ludique
 pleasant	,	agréable
 plump	,	dodu / dodue
 pointy	,	pointu / pointue
-popular	,	populaire
 poor	,	pauvre
+popular	,	populaire
 positive	,	positif / positive
 potential	,	potentiel / potentielle
 powerful	,	puissant / puissante
@@ -685,10 +685,10 @@ sibylline	,	sibyllin / sibylline
 significant	,	significatif / significative
 silent	,	silencieux / silencieuse
 silky	,	soyeux / soyeuse
-single	,	célibataire
 similar	,	similaire
 simple	,	simple
 simultaneous	,	simultané / simultanée
+single	,	célibataire
 skillful	,	habile
 skinny	,	maigre
 slender	,	mince
@@ -716,21 +716,21 @@ special	,	spécial / spéciale
 spectacular	,	spectaculaire
 spiteful	,	fielleux / fielleuse
 spontaneous	,	spontané / spontanée
+stable	,	stable
 stainless	,	inoxydable
 static	,	statique
 stationary	,	stationnaire
 statutory	,	statutaire
 steep	,	raide
-straight	,	droit / droite
-strong	,	fort / forte
-stable	,	stable
 stichy	,	collant / collante
 sticky	,	gluant / gluante
 stiff	,	rigide
 stinky	,	puant / puante
+straight	,	droit / droite
 strange	,	étrange
 stressful	,	stressant / stressante
 strict	,	strict / stricte
+strong	,	fort / forte
 stuck	,	coincé / coincée
 stunning	,	étourdissant / étourdissante
 subarctic	,	subarctique

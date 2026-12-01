@@ -25,7 +25,6 @@ ancestor	,	le / la	,	ancêtre
 anchor	,	la	,	ancre
 anecdote	,	la	,	anecdote
 anger	,	la	,	colère
-animosity	,	la	,	animosité
 announcement	,	la	,	annonce
 antique	,	la	,	antique
 anxiety	,	la	,	anxiété
@@ -71,9 +70,8 @@ barrier	,	la	,	barrière
 basket	,	le	,	panier
 bastard	,		,	bâtard / bâtarde
 battle	,	la	,	bataille
-beggar	,		,	gueux / gueuse
-bravado	,	la	,	bravade
 beam	,	le	,	faisceau
+beggar	,		,	gueux / gueuse
 beginner	,		,	débutant / débutante
 behaviour	,	le	,	comportement
 belief	,	la	,	croyance
@@ -90,13 +88,14 @@ border	,	la	,	frontière
 box	,	la	,	boîte
 branch	,	la	,	branche
 brand	,	la	,	marque
-brotherhood	,	la	,	fraternité
+bravado	,	la	,	bravade
 bride	,	la	,	mariée
 bridegroom	,	le	,	jeune marié
+brotherhood	,	la	,	fraternité
 bubble	,	la	,	bulle
+bunch	,	le	,	bouquet
 burden	,	le	,	fardeau
 burglary	,	le	,	cambriolage
-bunch	,	le	,	bouquet
 cage	,	la	,	cage
 calendar	,	le	,	calendrier
 camera	,	la	,	caméra
@@ -242,8 +241,8 @@ disinformation	,	la	,	désinformation
 disparity	,	la	,	disparité
 disposal	,	la	,	disposition
 distance	,	la	,	distance
-distribution	,	la	,	distribution
 distress	,	la	,	détresse
+distribution	,	la	,	distribution
 DIY	,	le	,	bricolage
 dogma	,	le	,	dogme
 downtown	,	le	,	centre-ville
@@ -251,10 +250,11 @@ drama	,	le	,	drame
 dream	,	le	,	rêve
 due date	,	la	,	date d’échéance
 duty	,	le	,	devoir
+dwarf	,		,	nain / naine
 echo	,	le	,	écho
 edge	,	le	,	bord
-efficiency	,	la	,	efficacité
 effect	,	le	,	effet
+efficiency	,	la	,	efficacité
 effort	,	le	,	effort
 egoism	,	le	,	égoïsme
 elder	,		,	aîné / aînée
@@ -385,9 +385,9 @@ hole	,	le	,	trou
 holiday	,	la	,	vacance
 hometown	,	la	,	ville natale
 honor	,	le	,	honneur
+hope	,	le	,	espoir
 host	,		,	hôte / hôtesse
 hostage	,	le	,	otage
-hope	,	le	,	espoir
 housekeeping	,	le	,	ménage
 housework	,	les	,	travaux ménagers
 housing	,	le	,	logement
@@ -423,6 +423,7 @@ integrity	,	la	,	intégrité
 intensity	,	la	,	intensité
 interaction	,	la	,	interaction
 interference	,	la	,	ingérence
+interval	,	le	,	intervalle
 introduction	,	la	,	introduction
 introspection	,	la	,	introspection
 inventory	,	le	,	inventaire
@@ -432,8 +433,8 @@ item	,	le	,	article
 itinerary	,	le	,	itinéraire
 joke	,	la	,	blague
 journey	,	le	,	périple
-justice	,	la	,	justice
 junk	,	la	,	camelote
+justice	,	la	,	justice
 kind	,	le	,	genre
 knot	,	le	,	nœud
 knowledge	,	la	,	connaissance
@@ -471,7 +472,7 @@ loyalty	,	la	,	fidélité
 luck	,	la	,	chance
 luggage	,	le	,	bagage
 lust	,	la	,	luxure
-lyric	,	les	,	paroles
+lyrics	,	les	,	paroles
 machine	,	la	,	machine
 magazine	,	le	,	magazine
 magic	,	la	,	magie
@@ -482,10 +483,10 @@ management	,	la	,	gestion
 manner	,	la	,	manière
 manoeuvre	,	la	,	manoeuvre
 manure	,	le	,	fumier
+map	,	la	,	carte
 mark	,	la	,	marque
 marriage	,	le	,	mariage
 master	,		,	maître / maîtresse
-map	,	la	,	carte
 mate	,	le / la	,	camarade
 material	,	le	,	matériel
 maximum	,	le	,	maximum
@@ -529,18 +530,16 @@ morality	,	la	,	moralité
 mortgage	,	la	,	hypothèque
 motor	,	le	,	moteur
 movement	,	le	,	mouvement
-murderer	,		,	meurtrier / meurtrière
-mutation	,	la	,	mutation
-nap	,	la	,	sieste
-negligence	,	la	,	négligence
-nothingness	,	le	,	néant
-novel	,	le	,	roman
 movie	,	le	,	film
+murderer	,		,	meurtrier / meurtrière
 music	,	la	,	musique
+mutation	,	la	,	mutation
 mystery	,	le	,	mystère
 myth	,	le	,	mythe
 name	,	le	,	nom
+nap	,	la	,	sieste
 nature	,	la	,	nature
+negligence	,	la	,	négligence
 negotiation	,	la	,	négociation
 neighbor	,		,	voisin / voisine
 neighborhood	,	le	,	quartier
@@ -550,12 +549,14 @@ nightmare	,	le	,	cauchemar
 noise	,	le	,	bruit
 nostalgia	,	la	,	nostalgie
 nothing	,	le	,	rien
+nothingness	,	le	,	néant
+novel	,	le	,	roman
 nuance	,	la	,	nuance
 nugget	,	la	,	pépite
-odor	,	la	,	odeur
 obligation	,	la	,	obligation
 obstacle	,	le	,	obstacle
 occasion	,	la	,	occasion
+odor	,	la	,	odeur
 offense	,	la	,	infraction
 operation	,	la	,	opération
 opinion	,		,	le avis / la opinion
@@ -563,9 +564,9 @@ opponent	,	le / la	,	adversaire
 opportunity	,	la	,	opportunité
 option	,	la	,	option
 ordeal	,	la	,	épreuve
-orphan	,		,	orphelin / orpheline
 organization	,	la	,	organisation
 origin	,	la	,	origine
+orphan	,		,	orphelin / orpheline
 outage	,	la	,	panne
 output	,	le	,	extrant
 overlord	,		,	suzerain / suzeraine
@@ -615,9 +616,9 @@ platform	,	le	,	quai
 plausibility	,	la	,	plausibilité
 pleasure	,	le	,	plaisir
 pocket	,	la	,	poche
-pollution	,	la	,	pollution
 point	,	le	,	point
 poison	,	le	,	poison
+pollution	,	la	,	pollution
 porcelain	,	la	,	porcelaine
 pose	,	la	,	pose
 position	,	la	,	position
@@ -641,9 +642,13 @@ prey	,	la	,	proie
 pride	,	la	,	fierté
 priority	,	la	,	priorité
 privacy	,	la	,	confidentialité
+probability	,	la	,	probabilité
+probe	,	la	,	sonde
+problem	,	le	,	problème
 procedure	,	la	,	procédure
 process	,	le	,	processus
-probability	,	la	,	probabilité
+product	,	le	,	produit
+productivity	,	la	,	productivité
 profile	,	le	,	profil
 profit	,	le	,	profit
 progress	,	le	,	progrès
@@ -652,14 +657,10 @@ proof	,	la	,	preuve
 propensity	,	la	,	propension
 proposal	,	la	,	proposition
 proprietary	,	la	,	bienséance
+prosperity	,	la	,	prospérité
 protagonist	,	le / la	,	protagoniste
 protection	,	la	,	protection
 protocol	,	le	,	protocole
-probe	,	la	,	sonde
-problem	,	le	,	problème
-product	,	le	,	produit
-productivity	,	la	,	productivité
-prosperity	,	la	,	prospérité
 provider	,		,	fournisseur / fournisseuse
 pseudonym	,	le	,	pseudonyme
 psyche	,	la	,	psyché
@@ -678,19 +679,18 @@ ramp	,	la	,	rampe
 rampart	,	le	,	rampart
 range	,	la	,	gamme
 rank	,	le	,	rang
-ransom	,	la	,	rançon
 rate	,	le	,	taux
 reality	,	la	,	réalité
 reason	,	la	,	raison
-recession	,	la	,	récession
-recognition	,	la	,	reconnaissance
-record	,	le	,	record
 receipt	,	le	,	reçu
 reception	,	la	,	réception
+recession	,	la	,	récession
 recipe	,	la	,	recette
 recipient	,	le / la	,	destinataire
 reciprocity	,	la	,	réciprocité
+recognition	,	la	,	reconnaissance
 recommendation	,	la	,	recommandation
+record	,	le	,	record
 reference	,	la	,	référence
 reflection	,	la	,	réflexion
 refuge	,	le	,	refuge
@@ -721,6 +721,7 @@ rhythm	,	le	,	rythme
 ring	,	la	,	bague
 riot	,	la	,	émeute
 risk	,	le	,	risque
+rival	,		,	rival / rivale
 role	,	le	,	rôle
 roommate	,	le / la	,	colocataire
 root	,	la	,	racine
@@ -775,10 +776,10 @@ slice	,	la	,	tranche
 slope	,	la	,	pente
 slot	,	le	,	créneau
 soap opera	,	le	,	feuilleton
-solidarity	,	la	,	solidarité
-song	,	la	,	chanson
 society	,	la	,	société
+solidarity	,	la	,	solidarité
 solution	,	la	,	solution
+song	,	la	,	chanson
 soul	,	la	,	âme
 sound	,	le	,	son
 source	,	la	,	source
@@ -871,15 +872,15 @@ toy	,	le	,	jouet
 trace	,	la	,	trace
 track	,	la	,	piste
 trade	,	le	,	commerce
+traffic	,	la	,	circulation
 traffic jam	,	le	,	embouteillage
 trainer	,		,	entraîneur / entraîneuse
 training	,	la	,	formation
+traitor	,		,	traitre / traîtresse
 transition	,	la	,	passage
 transparency	,	la	,	transparence
 trash	,	les	,	déchets
 trash can	,	la	,	poubelle
-traffic	,	la	,	circulation
-traitor	,		,	traitre / traîtresse
 treachery	,	la	,	traîtrise
 treasure	,	le	,	trésor
 treatment	,	le	,	traitement
@@ -904,10 +905,10 @@ vacation	,	le	,	congé
 value	,	la	,	valeur
 vanity	,	la	,	vanité
 variation	,	la	,	variation
+velvet	,	le	,	velours
 vendetta	,	la	,	vendetta
 veracity	,	la	,	véracité
 version	,	la	,	version
-velvet	,	le	,	velours
 viability	,	la	,	viabilité
 vial	,	la	,	fiole
 vibe	,	la	,	ambiance
@@ -915,9 +916,8 @@ victim	,	la	,	victime
 video	,	la	,	vidéo
 view	,	la	,	vue
 vigor	,	la	,	vigueur
-virtue	,	la	,	vertu
+vitalidade	,	la	,	vertu
 vitality	,	la	,	vitalité
-rival	,		,	rival / rivale
 voice	,	la	,	voix
 volunteer	,	le / la	,	bénévole
 warning	,	le	,	avertissement
@@ -933,8 +933,8 @@ wildcrafting	,	la	,	cueillette
 winner	,		,	gagnant / gagnante
 wisdom	,	la	,	sagesse
 wish	,	le	,	souhait
-workaholic	,	le	,	bourreau de travail
 word	,	le	,	mot
+workaholic	,	le	,	bourreau de travail
 worry 	,	la	,	inquiétude
 yield	,	le	,	rendement
 youth	,	la	,	jeunesse

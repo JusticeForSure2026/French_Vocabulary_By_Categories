@@ -7,8 +7,8 @@ Each word has its English translation.
 
 | Category | Words |
 | :--- | :--- |
-| **Nouns** | **940** |
-| **Verbs** | **1476** |
+| **Nouns** | **935** |
+| **Verbs** | **1480** |
 | **Adverbs** | **104** |
 | **Position** | **32** |
 | **Prepositions** | **24** |
@@ -19,8 +19,10 @@ Each word has its English translation.
 | **Body Parts** | **67** |
 | **Health care** | **61** |
 | **Medicine** | **7** |
-| **Academic** | **139** |
+| **Academic** | **137** |
 | **Chemistry** | **34** |
+| **Biology** | **8** |
+| **Astronomy** | **19** |
 | **Units** | **32** |
 | **Computer Words** | **47** |
 | **Royal** | **30** |
@@ -30,7 +32,8 @@ Each word has its English translation.
 | **Judiciary** | **55** |
 | **Bank** | **13** |
 | **Office** | **24** |
-| **Jobs** | **130** |
+| **Jobs** | **131** |
+| **Sports** | **20** |
 | **Musical Instrument** | **17** |
 | **Colors** | **12** |
 | **Food** | **75** |
@@ -48,14 +51,15 @@ Each word has its English translation.
 | **Clothing Accessories** | **31** |
 | **House** | **94** |
 | **Kitchen** | **27** |
-| **Home Tools** | **35** |
+| **Home Tools** | **32** |
+| **Car parts** | **24** |
 | **Buildings** | **72** |
 | **Transportation** | **29** |
 | **Countries** | **49** |
 | **Nationality** | **51** |
 | **Religions** | **40** |
 
-### So far it contains 5465 words in total.
+### So far it contains 5368 words in total.
 
 # 📥 How to Use (Choose Your Option)
 

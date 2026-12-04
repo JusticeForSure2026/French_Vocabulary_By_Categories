@@ -25,6 +25,7 @@ ancestor	,	le / la	,	ancêtre
 anchor	,	la	,	ancre
 anecdote	,	la	,	anecdote
 anger	,	la	,	colère
+animosity	,	la	,	animosité
 announcement	,	la	,	annonce
 antique	,	la	,	antique
 anxiety	,	la	,	anxiété
@@ -71,7 +72,6 @@ basket	,	le	,	panier
 bastard	,		,	bâtard / bâtarde
 battle	,	la	,	bataille
 beam	,	le	,	faisceau
-beggar	,		,	gueux / gueuse
 beginner	,		,	débutant / débutante
 behaviour	,	le	,	comportement
 belief	,	la	,	croyance
@@ -250,7 +250,6 @@ drama	,	le	,	drame
 dream	,	le	,	rêve
 due date	,	la	,	date d’échéance
 duty	,	le	,	devoir
-dwarf	,		,	nain / naine
 echo	,	le	,	écho
 edge	,	le	,	bord
 effect	,	le	,	effet
@@ -312,7 +311,7 @@ firework	,	le	,	feu d’artifice
 flag	,	le	,	drapeau
 flank	,	le	,	flanc
 flavor	,	la	,	saveur
-flexibility	,	la	,	souplesse
+flexibility	,	la	,	flexibilité
 flow	,	le	,	flux
 flyer	,	le	,	prospectus
 fool	,	le / la	,	imbécile
@@ -423,7 +422,6 @@ integrity	,	la	,	intégrité
 intensity	,	la	,	intensité
 interaction	,	la	,	interaction
 interference	,	la	,	ingérence
-interval	,	le	,	intervalle
 introduction	,	la	,	introduction
 introspection	,	la	,	introspection
 inventory	,	le	,	inventaire
@@ -472,7 +470,7 @@ loyalty	,	la	,	fidélité
 luck	,	la	,	chance
 luggage	,	le	,	bagage
 lust	,	la	,	luxure
-lyrics	,	les	,	paroles
+lyric	,	les	,	paroles
 machine	,	la	,	machine
 magazine	,	le	,	magazine
 magic	,	la	,	magie
@@ -531,7 +529,6 @@ mortgage	,	la	,	hypothèque
 motor	,	le	,	moteur
 movement	,	le	,	mouvement
 movie	,	le	,	film
-murderer	,		,	meurtrier / meurtrière
 music	,	la	,	musique
 mutation	,	la	,	mutation
 mystery	,	le	,	mystère
@@ -679,6 +676,7 @@ ramp	,	la	,	rampe
 rampart	,	le	,	rampart
 range	,	la	,	gamme
 rank	,	le	,	rang
+ransom	,	la	,	rançon
 rate	,	le	,	taux
 reality	,	la	,	réalité
 reason	,	la	,	raison
@@ -718,7 +716,6 @@ review	,	la	,	revue
 revolution	,	la	,	révolution
 reward	,	la	,	récompense
 rhythm	,	le	,	rythme
-ring	,	la	,	bague
 riot	,	la	,	émeute
 risk	,	le	,	risque
 rival	,		,	rival / rivale
@@ -790,7 +787,6 @@ species	,	la	,	espèce
 speech	,	le	,	discours
 spirit	,	le	,	esprit
 spot	,	le	,	endroit
-stable	,	la	,	écurie
 staff	,	le	,	personnel
 stain	,	la	,	tache
 stake	,	le	,	enjeu
@@ -844,7 +840,6 @@ target	,	la	,	cible
 task	,	la	,	tâche
 team	,	la	,	équipe
 teammate	,		,	coéquipier / coéquipière
-telescope	,	le	,	télescope
 temperament	,	le	,	tempérament
 temptation	,	la	,	tentation
 tenant	,	le / la	,	locataire
@@ -916,7 +911,7 @@ victim	,	la	,	victime
 video	,	la	,	vidéo
 view	,	la	,	vue
 vigor	,	la	,	vigueur
-vitalidade	,	la	,	vertu
+virtue	,	la	,	vertu
 vitality	,	la	,	vitalité
 voice	,	la	,	voix
 volunteer	,	le / la	,	bénévole
